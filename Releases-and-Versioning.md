@@ -1,3 +1,5 @@
+The steps below mirror [docs/deployment.md, "Releases"](https://github.com/ahmershahdev/holidayops/blob/main/docs/deployment.md#releases), which is the source of truth.
+
 HolidayOps uses [semantic versioning](https://semver.org/): `vMAJOR.MINOR.PATCH`.
 
 | Version | Means |
