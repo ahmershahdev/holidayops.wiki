@@ -1,0 +1,1 @@
+HolidayOps by [Syed Ahmer Shah](https://ahmershah.dev) · MIT License · support@ahmershah.dev · The repository's [docs/](https://github.com/ahmershahdev/holidayops/tree/main/docs) are the source of truth.
